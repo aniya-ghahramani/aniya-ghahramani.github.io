@@ -1,0 +1,426 @@
+/* ==============================nav=============================== */
+.titillium-web-regular {
+    font-family: "Titillium Web", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+nav {
+    background-color: rgba(0, 255, 255, 0.829);
+    height: 100px;
+}
+
+.navbar-brand {
+    width: 74px;
+    height: 78px;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+.navbar-nav {
+    width: 450px;
+}
+
+.nav-buttons {
+    width: auto;
+}
+
+.nav-button1 {
+    width: 200px;
+    height: 35px;
+    font-size: 15px;
+    background-color: white;
+    color: black;
+}
+
+.nav-button2 {
+    width: 200px;
+    height: 35px;
+    font-size: 15px;
+    background-color: red;
+    color: white;
+}
+
+.nav-item {
+    width: 200px;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.navbar-nav .nav-link {
+    color: white;
+    transition: all 100ms ease 0s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: red;
+}
+
+.nav-buttons a:hover .nav-button1 {
+    background-color: black;
+    border: 2px solid white;
+    color: white;
+}
+
+.nav-buttons a:hover .nav-button2 {
+    background-color: white;
+    color: black;
+}
+
+@media all and (min-width:992px) and (max-width:1199px) {
+    .nav-button1 {
+        width: 170px;
+        height: 35px;
+        font-size: 13px;
+    }
+}
+
+/* ---------------------------sub menus---------------------------- */
+.submenu1 {
+    width: 100vw;
+    margin-left: -110px;
+    margin-top: 40px;
+    position: absolute;
+    top: 100%;
+    height: 545px;
+    background-color: darkorange;
+    padding-top: 50px;
+    overflow-y: auto;
+    visibility: hidden;
+    z-index: 1000;
+    transition: all 1s ease 0s;
+}
+
+.submenu1-text1 {
+    height: 41px;
+    margin-right: 40px;
+    margin-left: 40px;
+    margin-bottom: 30px;
+    font-size: 34px;
+    text-align: left;
+}
+
+.submenu1-box1 {
+    height: 60px;
+    margin-right: 40px;
+    margin-left: 40px;
+}
+
+.submenu1-header {
+    height: 60px;
+    list-style-type: none;
+}
+
+.submenu1-header-item {
+    height: 60px;
+    width: 120px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.submenu1-header-item1 {
+    text-decoration-color: red;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 6px;
+}
+
+.submenu1-box2 {
+    height: 1015px;
+}
+
+.submenu1-box3 {
+    height: 235px;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+.submenu1-product1 {
+    width: 220px;
+    height: 231px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.submenu1-product1 a {
+    letter-spacing: 1px;
+}
+
+.submenu1-product1 a .text1 {
+    font-size: 15px;
+    letter-spacing: 0px;
+}
+
+.submenu1-product1 a .text2 {
+    letter-spacing: 0px;
+}
+
+.product1-box1 {
+    margin-top: 12px;
+    width: 209px;
+    height: 161px;
+}
+
+.submenu1-explorebutton {
+    letter-spacing: 1px;
+    font-size: 15px;
+    width: fit-content;
+}
+
+.submenu1-explorebutton a {
+    line-height: 13px;
+    color: black;
+}
+
+.submenu1-explorebutton a:hover {
+    color: #bfc2c4;
+}
+
+.submenu1-buildbutton {
+    letter-spacing: 1px;
+    font-size: 15px;
+    width: 145px;
+    margin-left: 14px;
+}
+
+.submenu1-buildbutton a {
+    line-height: 13px;
+    margin-left: 17px;
+    color: #ed0000;
+}
+
+.submenu1-buildbutton a:hover {
+    color: #bfc2c4;
+}
+
+.submenu1-product1-img {
+    margin-top: -30px;
+    width: 205px;
+    height: 154px;
+}
+
+.imgbox1 {
+    width: 205px;
+    height: 92px;
+    background-color: rgba(137, 43, 226, 0.737);
+}
+
+.submenu1-product1 a .text3 {
+    font-size: 15px;
+    letter-spacing: 0px;
+    margin-top: -40px;
+}
+
+.submenu1-product1 a .text4 {
+    font-size: 14px;
+    letter-spacing: 0px;
+}
+
+.submenu1-imagesbox {
+    width: 88%;
+    height: 498px;
+}
+
+.submenu1-imagebox1 {
+    width: 48%;
+    height: 498px;
+}
+
+.submenu1-imagebox2 {
+    width: 48%;
+    height: 498px;
+}
+
+.image1 {
+    width: 254px;
+    height: 100%;
+}
+
+.textbox1 {
+    width: 280px;
+    height: 498px;
+}
+
+.textbox1-text1 {
+    width: 150px;
+    letter-spacing: 1px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18px;
+}
+
+.textbox1-text2 {
+    width: 200px;
+    height: 190px;
+    letter-spacing: 1px;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 38px;
+}
+
+.textbox1-text3 {
+    width: 200px;
+    height: 100px;
+    letter-spacing: 0px;
+    font-size: 15px;
+    font-weight: 450;
+    line-height: 19px;
+}
+
+.textbox1-button {
+    width: 200px;
+    height: 32px;
+    background-color: white;
+}
+
+.textbox1-button a {
+    width: 200px;
+    height: 32px;
+    font-size: 14px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    color: black;
+}
+
+.textbox1-button a:hover {
+    border: 1px solid white;
+    background-color: black;
+    color: white;
+}
+
+.textbox2-text2 {
+    width: 200px;
+    height: 120px;
+    letter-spacing: 1px;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 38px;
+}
+
+.textbox2-text3 {
+    width: 200px;
+    height: 160px;
+    letter-spacing: 0px;
+    font-size: 15px;
+    font-weight: 450;
+    line-height: 19px;
+}
+
+li:hover .submenu1 {
+    transform: translateY(0px);
+    opacity: 1;
+    visibility: visible;
+}
+
+/* .submenu2{
+    height: 500px;
+    background-color: aquamarine;
+    margin-top: 40px;
+} */
+html,
+body {
+    position: relative;
+    height: 100%;
+}
+
+body {
+    background: #000;
+    font-family:
+        Helvetica Neue,
+        Helvetica,
+        Arial,
+        sans-serif;
+    font-size: 14px;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slider {
+    height: 708px;
+}
+
+.slider-explorebutton {
+    width: 253px;
+    height: 33px;
+    background-color: black;
+    border: 2px solid white;
+}
+
+.slider-explorebutton a {
+    height: 33px;
+    line-height: 33px;
+    color: white;
+}
+
+.slider-viewoffersbutton {
+    width: 253px;
+    height: 33px;
+    background-color: white;
+    border: 2px solid black;
+}
+
+.slider-viewoffersbutton a {
+    height: 33px;
+    line-height: 33px;
+    color: black;
+}
+
+.slider-explorebutton a:hover {
+    background-color: white;
+    color: black;
+}
+
+.slider-viewoffersbutton a:hover {
+    background-color: black;
+    color: white;
+}
+
+.slider-viewoffersbutton:has(a:hover) {
+    border: 2px solid white;
+}
+/* .mega-menu{
+    top: 100%;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    height: 500px;
+} */
+ .slider-text2{
+    font-size: 36px;
+ }
+.slider2-textbox{
+    height: 400px;
+    left: 0;
+    right: auto;
+    bottom: 0;
+    top: 40%;
+}
+@media all and (min-width:576px){
+    .slider2-textbox{
+    top: 0;
+    margin-top: 200px;
+    }
+}
