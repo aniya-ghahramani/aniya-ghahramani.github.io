@@ -1,3 +1,17 @@
+/* -------------------------------fonts---------------------------- */
+@font-face {
+    font-family: 'MMC';
+    src: url('../fonts/MMC-Regular.eot');
+    src: url('../fonts/MMC-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/MMC-Regular.woff2') format('woff2'),
+        url('../fonts/MMC-Regular.woff') format('woff'),
+        url('../fonts/MMC-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
 /* ==============================nav=============================== */
 .titillium-web-regular {
     font-family: "Titillium Web", sans-serif;
@@ -325,7 +339,7 @@ body {
 }
 
 body {
-    background: #000;
+    background: white;
     font-family:
         Helvetica Neue,
         Helvetica,
@@ -423,4 +437,20 @@ body {
     top: 0;
     margin-top: 200px;
     }
+}
+.textbox3{
+    height: auto;
+    padding: 56px 0 0;
+    font-family: MMC;
+}
+@media all and (min-width:768px){
+    .textbox3{
+        padding: 32px 176px 0;
+    }
+}
+.textbox3 h3{
+    font-size: 55px;
+}
+.textbox3 p{
+    font-size: 16px;
 }

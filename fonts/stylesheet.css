@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'MMC';
+    src: url('MMC-Regular.eot');
+    src: url('MMC-Regular.eot?#iefix') format('embedded-opentype'),
+        url('MMC-Regular.woff2') format('woff2'),
+        url('MMC-Regular.woff') format('woff'),
+        url('MMC-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
