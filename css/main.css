@@ -441,7 +441,7 @@ body {
 /* -----------------------------textbox3------------------------- */
 .textbox3{
     height: auto;
-    padding: 56px 0 0;
+    padding: 56px 30px 0;
     font-family: MMC;
 }
 @media all and (min-width:768px){
@@ -458,7 +458,8 @@ body {
 /* ----------------------------car boxes---------------------------- */
 .mainbox1{
   width: 100%;
-  margin-top: 60px;
+  margin-top: 80px;
+  margin-bottom: 100px;
 }
 .row{
   font-family: 'MMC';
@@ -504,4 +505,100 @@ body {
 }
 .car-box:hover p{
   color: white;
+}
+/* ------------------------shopping tools card---------------------- */
+.shopping-tools-card{
+    height: auto;
+}
+.card1{
+    width: 160px;
+    height: 140px;
+    margin-bottom: 20px;
+    transition: all 300MS ease 0s;
+}
+.card1 a{
+    width: 160px;
+    height: inherit;
+    padding-top: 35px;
+    background-color: rgb(245 245 245);
+}
+.icon1-black{
+    width: 40px;
+    height: 48px;
+    display: block;
+}
+.icon1-red{
+    width: 40px;
+    height: 48px;
+    display: none;
+}
+.card1 a span{
+    font-family: 'MMC';
+    line-height: 18px;
+    color: black;
+}
+.card-box:hover .icon1-black{
+    display: none;
+}
+.card-box:hover .icon1-red{
+    display: block;
+}
+.card-box:hover span{
+    color: #c60020;
+}
+.card1:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 5px 15px rgb(0,0,0,0.15);
+}
+/* -----------------------------image text1-------------------------- */
+.image-text1{
+    height: 560px;
+}
+.image-text1 img{
+    height: 100%;
+    object-fit: cover;
+}
+.fst-mmc{
+    font-family: 'MMC';
+}
+.image-text1-textbox-h2{
+    font-size: 32px;
+}
+.image-text1 .container-fluid{
+    margin-top: 250px;
+}
+@media all and (min-width:768px){
+    .image-text1 .container-fluid{
+        width: 400px;
+    }
+    .image-text1{
+        padding-top: 100px;
+        padding-left: 60px;
+    }
+}
+@media all and (min-width:576px){
+    .image-text1{
+        background-image: url(../images/BEV-Spotlight-d.jpg);
+        height: 550px;
+        background-size: cover;
+        background-position: center;
+    }
+
+}
+@media all and (min-width:576px) and (max-width:768px){
+    .image-text1{
+        padding-top: 200px;
+    }
+}
+/* --------------------------car1 info box----------------------- */
+.car1-info-textbox{
+    height: 351px;
+    padding: 0;
+
+}
+.car1-infobox{
+    padding-top: 8vw;
+    padding-bottom: 10vw;
+    margin-left: 10%;
+    margin-right: 10%;
 }
