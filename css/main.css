@@ -810,3 +810,46 @@ body {
 .footer-list-items li a:hover{
     text-decoration: underline;
 }
+.social-box{
+    border-bottom: 1px solid #777;
+}
+/* *************************for desktop************************ */
+.desktop-footer .row{
+    padding-left: 90px;
+}
+.desktop-footer-list-items{
+    list-style-type: none;
+}
+.desktop-footer-list-items li a{
+    text-decoration: none;
+    font-size: 15px;
+    color: #888;
+    font-family: "MMC";
+}
+.social-media-pages{
+    width: 200px;
+    height: fit-content;
+    margin-right: 120px;
+}
+.social-media-pages a{
+    height: fit-content;
+}
+.desktop-footer{
+    border-bottom: 2px solid #777;
+}
+/* -------------------------footer box------------------------ */
+.footer-box{
+    padding-left: 80px;
+    padding-right: 80px;
+}
+ .footer-box-col a{
+    text-decoration: none;
+    font-family: "MMC";
+    font-size: 15px;
+ }
+ .footer-box-col a:hover{
+    text-decoration: underline;
+ }
+ .footer-box p{
+    font-size: 12px;
+ }
