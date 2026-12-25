@@ -836,6 +836,8 @@ body {
 }
 .desktop-footer{
     border-bottom: 2px solid #777;
+    padding-top: 100px;
+    padding-left: 80px;
 }
 /* -------------------------footer box------------------------ */
 .footer-box{
