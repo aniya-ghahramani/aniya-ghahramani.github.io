@@ -700,3 +700,37 @@ body {
  .footer-box p{
     font-size: 12px;
  }
+/* -----------------------footer nav----------------------- */
+.footer-nav{
+    height: fit-content;
+}
+.footer-nav ul{
+    list-style-type: none;
+}
+.footer-nav ul li{
+    width: fit-content;
+}
+.footer-nav ul li a{
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #aaa;
+}
+.icon-gray{
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+.icon-red{
+    width: 24px;
+    height: 24px;
+    display: none;
+}
+.footer-nav ul li a:hover span{
+    color: #c60020;
+}
+.footer-nav ul li a:hover .icon-gray{
+    display: none;
+}
+.footer-nav ul li a:hover .icon-red{
+    display: block;
+}
