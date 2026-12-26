@@ -19,8 +19,7 @@
 }
 
 nav {
-    background-color: rgba(0, 255, 255, 0.829);
-    height: 100px;
+    height: auto;
 }
 
 .navbar-brand {
@@ -57,12 +56,16 @@ nav {
 }
 
 .nav-item {
-    width: 200px;
+    width: fit-content;
     font-size: 13px;
     letter-spacing: 3px;
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
 }
 
 .navbar-nav .nav-link {
+    width: fit-content;
     color: white;
     transition: all 100ms ease 0s;
 }
@@ -89,204 +92,56 @@ nav {
         font-size: 13px;
     }
 }
+@media (max-width: 992px) {
 
-/* ---------------------------sub menus---------------------------- */
-.submenu1 {
-    width: 100vw;
-    margin-left: -110px;
-    margin-top: 40px;
-    position: absolute;
-    top: 100%;
-    height: 545px;
-    background-color: darkorange;
-    padding-top: 50px;
-    overflow-y: auto;
-    visibility: hidden;
-    z-index: 1000;
-    transition: all 1s ease 0s;
+.navbar-collapse {
+    background-color: white;
+    width: 100%;
+    padding: 15px 20px;
 }
 
-.submenu1-text1 {
-    height: 41px;
-    margin-right: 40px;
-    margin-left: 40px;
-    margin-bottom: 30px;
-    font-size: 34px;
-    text-align: left;
+.navbar-nav {
+    width: 100%;
 }
 
-.submenu1-box1 {
-    height: 60px;
-    margin-right: 40px;
-    margin-left: 40px;
+.navbar-nav .nav-item {
+    width: 100%;
+    text-align: left ;
+    padding: 15px 0;
 }
-
-.submenu1-header {
-    height: 60px;
-    list-style-type: none;
-}
-
-.submenu1-header-item {
-    height: 60px;
-    width: 120px;
-    font-size: 14px;
-    letter-spacing: 1px;
-}
-
-.submenu1-header-item1 {
-    text-decoration-color: red;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 6px;
-}
-
-.submenu1-box2 {
-    height: 1015px;
-}
-
-.submenu1-box3 {
-    height: 235px;
-    padding-left: 80px;
-    padding-right: 80px;
-}
-
-.submenu1-product1 {
-    width: 220px;
-    height: 231px;
-    padding-left: 5px;
-    padding-right: 5px;
-}
-
-.submenu1-product1 a {
-    letter-spacing: 1px;
-}
-
-.submenu1-product1 a .text1 {
-    font-size: 15px;
-    letter-spacing: 0px;
-}
-
-.submenu1-product1 a .text2 {
-    letter-spacing: 0px;
-}
-
-.product1-box1 {
-    margin-top: 12px;
-    width: 209px;
-    height: 161px;
-}
-
-.submenu1-explorebutton {
-    letter-spacing: 1px;
-    font-size: 15px;
-    width: fit-content;
-}
-
-.submenu1-explorebutton a {
-    line-height: 13px;
-    color: black;
-}
-
-.submenu1-explorebutton a:hover {
-    color: #bfc2c4;
-}
-
-.submenu1-buildbutton {
-    letter-spacing: 1px;
-    font-size: 15px;
-    width: 145px;
-    margin-left: 14px;
-}
-
-.submenu1-buildbutton a {
-    line-height: 13px;
-    margin-left: 17px;
-    color: #ed0000;
-}
-
-.submenu1-buildbutton a:hover {
-    color: #bfc2c4;
-}
-
-.submenu1-product1-img {
-    margin-top: -30px;
-    width: 205px;
-    height: 154px;
-}
-
-.imgbox1 {
-    width: 205px;
-    height: 92px;
-    background-color: rgba(137, 43, 226, 0.737);
-}
-
-.submenu1-product1 a .text3 {
-    font-size: 15px;
-    letter-spacing: 0px;
-    margin-top: -40px;
-}
-
-.submenu1-product1 a .text4 {
-    font-size: 14px;
-    letter-spacing: 0px;
-}
-
-.submenu1-imagesbox {
-    width: 88%;
-    height: 498px;
-}
-
-.submenu1-imagebox1 {
-    width: 48%;
-    height: 498px;
-}
-
-.submenu1-imagebox2 {
-    width: 48%;
-    height: 498px;
-}
-
-.image1 {
-    width: 254px;
-    height: 100%;
-}
-
-.textbox1 {
-    width: 280px;
-    height: 498px;
-}
-
-.textbox1-text1 {
-    width: 150px;
-    letter-spacing: 1px;
-    font-size: 14px;
+.navbar-nav .nav-link {
+    width: 100%;
+    color: #252525;
+    font-size: 25px;
+    letter-spacing: 0;
+    font-family: "MMC";
     font-weight: 500;
-    line-height: 18px;
+    text-transform: capitalize;
 }
 
-.textbox1-text2 {
-    width: 200px;
-    height: 190px;
-    letter-spacing: 1px;
-    font-size: 28px;
-    font-weight: 500;
-    line-height: 38px;
+.nav-buttons {
+    flex-direction: column;
+    width: 100%;
 }
 
-.textbox1-text3 {
-    width: 200px;
-    height: 100px;
-    letter-spacing: 0px;
-    font-size: 15px;
-    font-weight: 450;
-    line-height: 19px;
+.nav-buttons a {
+    width: 100%;
 }
-
+.nav-button1{
+    border: 2px solid black;
+}
+.nav-button1,
+.nav-button2 {
+    width: 100%;
+    margin: 8px 0;
+}
+}
+/* ----------------------------buttons------------------------- */
 .textbox1-button {
     width: 200px;
     height: 32px;
     background-color: white;
 }
-
 .textbox1-button a {
     width: 200px;
     height: 32px;
@@ -302,36 +157,7 @@ nav {
     color: white;
 }
 
-.textbox2-text2 {
-    width: 200px;
-    height: 120px;
-    letter-spacing: 1px;
-    font-size: 30px;
-    font-weight: 500;
-    line-height: 38px;
-}
-
-.textbox2-text3 {
-    width: 200px;
-    height: 160px;
-    letter-spacing: 0px;
-    font-size: 15px;
-    font-weight: 450;
-    line-height: 19px;
-}
-
-li:hover .submenu1 {
-    transform: translateY(0px);
-    opacity: 1;
-    visibility: visible;
-}
-
-/* .submenu2{
-    height: 500px;
-    background-color: aquamarine;
-    margin-top: 40px;
-} */
- /* ------------------------------slider---------------------------- */
+ /*-----------------------------slider--------------------------- */
 html,
 body {
     position: relative;
@@ -415,13 +241,6 @@ body {
 .slider-viewoffersbutton:has(a:hover) {
     border: 2px solid white;
 }
-/* .mega-menu{
-    top: 100%;
-    left: 0;
-    width: 100%;
-    z-index: 1000;
-    height: 500px;
-} */
  .slider-text2{
     font-size: 36px;
  }
@@ -437,6 +256,13 @@ body {
     top: 0;
     margin-top: 200px;
     }
+}
+.swiper-button-next,
+.swiper-button-prev{
+    color: #666;
+}
+.swiper-pagination-bullet{
+    background-color: white;
 }
 /* -----------------------------textbox3------------------------- */
 .textbox3{
@@ -471,7 +297,6 @@ body {
   background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
-  transition: background-image 300ms ease;
 }
 .car-box img{
   height: auto;
@@ -482,22 +307,42 @@ body {
 .textbox-car1 p{
   color: gray;
 }
-.box1:hover{
+.car-box::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 300ms ease;
+}
+.car-box:hover::before {
+    opacity: 1;
+}
+.car-box img,
+.textbox-car1 {
+    position: relative;
+}
+.box1::before{
   background-image: url(../images/2024-eclipse_cross-background.webp);
 }
-.box2:hover{
+.box2::before{
   background-image: url(../images/2025_OTL_background.png);
 }
-.box3:hover{
+.box3::before{
   background-image: url(../images/2027-outlander-background.jpg);
 }
-.box4:hover{
+.box4::before{
   background-image: url(../images/2026-outlander-phev-background.jpg);
 }
-.box5:hover{
+.box5::before{
   background-image: url(../images/2027-eclipse-sportback-ev-background-v2.jpg);
 }
-.box6:hover{
+.box6::before{
   background-image: url(../images/2026_Trail_Background.png);
 }
 .car-box:hover h3{
