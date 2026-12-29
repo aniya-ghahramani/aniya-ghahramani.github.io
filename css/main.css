@@ -10,35 +10,31 @@
     font-style: normal;
     font-display: swap;
 }
-
+.fst-mmc{
+    font-family: 'MMC';
+}
 /* ==============================nav=============================== */
 .titillium-web-regular {
     font-family: "Titillium Web", sans-serif;
     font-weight: 600;
     font-style: normal;
 }
-
 nav {
     height: auto;
 }
-
 .navbar-brand {
     width: 74px;
     height: 78px;
 }
-
 .navbar-toggler-icon {
     filter: brightness(0) invert(1);
 }
-
 .navbar-nav {
     width: 450px;
 }
-
 .nav-buttons {
     width: auto;
 }
-
 .nav-button1 {
     width: 200px;
     height: 35px;
@@ -46,7 +42,6 @@ nav {
     background-color: white;
     color: black;
 }
-
 .nav-button2 {
     width: 200px;
     height: 35px;
@@ -54,7 +49,6 @@ nav {
     background-color: red;
     color: white;
 }
-
 .nav-item {
     width: fit-content;
     font-size: 13px;
@@ -63,28 +57,23 @@ nav {
     font-weight: bold;
     text-transform: uppercase;
 }
-
 .navbar-nav .nav-link {
     width: fit-content;
     color: white;
     transition: all 100ms ease 0s;
 }
-
 .navbar-nav .nav-link:hover {
     color: red;
 }
-
 .nav-buttons a:hover .nav-button1 {
     background-color: black;
     border: 2px solid white;
     color: white;
 }
-
 .nav-buttons a:hover .nav-button2 {
     background-color: white;
     color: black;
 }
-
 @media all and (min-width:992px) and (max-width:1199px) {
     .nav-button1 {
         width: 170px;
@@ -93,17 +82,18 @@ nav {
     }
 }
 @media (max-width: 992px) {
-
 .navbar-collapse {
     background-color: white;
     width: 100%;
     padding: 15px 20px;
+    margin-left: -12px;
+    margin-right: -12px;
+    margin-bottom: -12px;
+    min-height: 100vh;
 }
-
 .navbar-nav {
     width: 100%;
 }
-
 .navbar-nav .nav-item {
     width: 100%;
     text-align: left ;
@@ -114,16 +104,13 @@ nav {
     color: #252525;
     font-size: 25px;
     letter-spacing: 0;
-    font-family: "MMC";
     font-weight: 500;
     text-transform: capitalize;
 }
-
 .nav-buttons {
     flex-direction: column;
     width: 100%;
 }
-
 .nav-buttons a {
     width: 100%;
 }
@@ -150,38 +137,21 @@ nav {
     letter-spacing: 0px;
     color: black;
 }
-
 .textbox1-button a:hover {
     border: 1px solid white;
     background-color: black;
     color: white;
 }
-
  /*-----------------------------slider--------------------------- */
 html,
 body {
     position: relative;
     height: 100%;
 }
-
-body {
-    background: white;
-    font-family:
-        Helvetica Neue,
-        Helvetica,
-        Arial,
-        sans-serif;
-    font-size: 14px;
-    color: #fff;
-    margin: 0;
-    padding: 0;
-}
-
 .swiper {
     width: 100%;
     height: 100%;
 }
-
 .swiper-slide {
     text-align: center;
     font-size: 18px;
@@ -190,54 +160,45 @@ body {
     justify-content: center;
     align-items: center;
 }
-
 .swiper-slide img {
     display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
-
 .slider {
     height: 708px;
 }
-
 .slider-explorebutton {
     width: 253px;
     height: 33px;
     background-color: black;
     border: 2px solid white;
 }
-
 .slider-explorebutton a {
     height: 33px;
     line-height: 33px;
     color: white;
 }
-
 .slider-viewoffersbutton {
     width: 253px;
     height: 33px;
     background-color: white;
     border: 2px solid black;
 }
-
 .slider-viewoffersbutton a {
     height: 33px;
     line-height: 33px;
     color: black;
 }
-
 .slider-explorebutton a:hover {
     background-color: white;
     color: black;
 }
-
 .slider-viewoffersbutton a:hover {
     background-color: black;
     color: white;
 }
-
 .slider-viewoffersbutton:has(a:hover) {
     border: 2px solid white;
 }
@@ -268,7 +229,6 @@ body {
 .textbox3{
     height: auto;
     padding: 56px 30px 0;
-    font-family: MMC;
 }
 @media all and (min-width:768px){
     .textbox3{
@@ -286,9 +246,6 @@ body {
   width: 100%;
   margin-top: 80px;
   margin-bottom: 100px;
-}
-.row{
-  font-family: 'MMC';
 }
 .car-box{
   height: auto;
@@ -378,7 +335,6 @@ body {
     display: none;
 }
 .card1 a span{
-    font-family: 'MMC';
     line-height: 18px;
     color: black;
 }
@@ -403,9 +359,6 @@ body {
     height: 100%;
     object-fit: cover;
 }
-.fst-mmc{
-    font-family: 'MMC';
-}
 .image-text1-textbox-h2{
     font-size: 32px;
 }
@@ -428,7 +381,6 @@ body {
         background-size: cover;
         background-position: center;
     }
-
 }
 @media all and (min-width:576px) and (max-width:767px){
     .image-text1{
@@ -466,10 +418,9 @@ body {
     }
     .car1-info-textbox{
         width: 328px;
-        height: fit-content;
     }
 }
-@media all and (min-width:768px) and (max-width:1199px){
+@media all and (min-width:769px) and (max-width:1199px){
     .car1-info-imgbox img{
         width: 100%;
     }
@@ -504,9 +455,6 @@ body {
     height: 100%;
     object-fit: cover;
 }
-.fst-mmc{
-    font-family: 'MMC';
-}
 .image-text2-textbox-h2{
     font-size: 32px;
 }
@@ -531,7 +479,6 @@ body {
         background-size: cover;
         background-position: center;
     }
-
 }
 /* -----------------------------image text3-------------------------- */
 .image-text3{
@@ -540,9 +487,6 @@ body {
 .image-text3 img{
     height: 100%;
     object-fit: cover;
-}
-.fst-mmc{
-    font-family: 'MMC';
 }
 .image-text3-textbox-h2{
     font-size: 63px;
@@ -561,9 +505,8 @@ body {
         background-size: cover;
         background-position: center;
     }
-
 }
-@media all and (min-width:576px) and (max-width:768px){
+@media all and (min-width:576px) and (max-width:767px){
     .image-text3{
         padding-top: 200px;
     }
@@ -585,8 +528,6 @@ body {
     color: #222;
     box-shadow: none;
     font-size: 18px;
-    font-family: "MMC";
-    font-weight: bolder;
     padding-top: 35px;
 }
 .accordion-button:hover{
@@ -623,6 +564,9 @@ body {
     background-color: #111;
     color: #fff;
 }
+.accordion-body p{
+    font-size: 14px;
+}
 .accordion2 > .accordion > .accordion-item{
     background-color: black;
     border: none;
@@ -633,7 +577,6 @@ body {
     color: #fff;
     box-shadow: none;
     font-size: 15px;
-    font-family: "MMC";
     font-weight: bolder;
 }
 .accordion2 > .accordion > .accordion-item >.accordion-header>.accordion-button::after{
@@ -649,8 +592,6 @@ body {
     text-decoration: none;
     font-size: 16px;
     color: #888;
-    font-family: "MMC";
-
 }
 .footer-list-items li a:hover{
     text-decoration: underline;
@@ -669,7 +610,6 @@ body {
     text-decoration: none;
     font-size: 15px;
     color: #888;
-    font-family: "MMC";
 }
 .social-media-pages{
     width: 200px;
@@ -691,7 +631,6 @@ body {
 }
  .footer-box-col a{
     text-decoration: none;
-    font-family: "MMC";
     font-size: 15px;
  }
  .footer-box-col a:hover{
