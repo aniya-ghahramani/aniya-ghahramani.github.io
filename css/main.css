@@ -542,7 +542,7 @@ body {
 }
 .accordion-button:not(.collapsed){
     background-color: #fff;
-    color: #777;
+    color: #222;
     box-shadow: none;
 }
 .accordion-button:not(.collapsed)::after {
@@ -625,13 +625,10 @@ body {
     padding-left: 80px;
 }
 /* -------------------------footer box------------------------ */
-.footer-box{
-    padding-left: 80px;
-    padding-right: 80px;
-}
  .footer-box-col a{
     text-decoration: none;
-    font-size: 15px;
+    font-size: 14px;
+    color: #bfc2b8;
  }
  .footer-box-col a:hover{
     text-decoration: underline;
@@ -639,6 +636,17 @@ body {
  .footer-box p{
     font-size: 12px;
  }
+ @media all and (min-width:768px) and (max-width:1199px){
+    .footer-box{
+    padding-left: 90px;
+    padding-right: 40px;
+}
+}
+ @media all and (min-width:1200px){
+    .footer-box{
+    padding-left: 150px;
+}
+}
 /* -----------------------footer nav----------------------- */
 .footer-nav{
     height: fit-content;
